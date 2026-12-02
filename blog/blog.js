@@ -26,7 +26,7 @@ function filterArticles(page = 1) {
   }
 
   blogResults.textContent = matches.length
-    ? `Hiển thị ${start + 1}–${start + visibleCards.size} trong ${matches.length} bài viết mẫu`
+    ? `Hiển thị ${start + 1}–${start + visibleCards.size} trong ${matches.length} mục`
     : 'Không tìm thấy bài viết phù hợp.';
 
   blogPagination.replaceChildren();

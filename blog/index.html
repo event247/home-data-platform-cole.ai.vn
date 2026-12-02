@@ -40,7 +40,7 @@
     <div class="wrap">
       <div class="section-head">
         <h2 id="blog-list-title">Bài viết theo chủ đề</h2>
-        <p class="sub">Danh sách mẫu để xem trước bố cục Blog.</p>
+        <p class="sub">Đọc bài viết đã có nội dung và xem trước các chủ đề sắp tới về AWS, dữ liệu, BI và AI.</p>
       </div>
       <div class="blog-filters" hidden>
         <label>Tìm bài viết <input type="search" id="blog-search" placeholder="Ví dụ: Lakehouse"></label>
@@ -59,38 +59,69 @@
         <article class="card blog-card" data-category="data">
           <img class="blog-cover" src="images/data-platform.webp" width="720" height="405" alt="" loading="lazy" decoding="async">
           <p class="eyebrow">Data Platform</p>
-          <h3>Data Platform là gì? Khi nào doanh nghiệp cần xây dựng?</h3>
+          <h3><a href="data-platform-la-gi.html">Data Platform là gì? Khi nào doanh nghiệp cần xây dựng?</a></h3>
           <p>Các thành phần của nền tảng dữ liệu và những dấu hiệu cho thấy doanh nghiệp cần một nguồn dữ liệu chung.</p>
+          <a class="textlink" href="data-platform-la-gi.html">Đọc bài viết</a>
         </article>
-        <article class="card blog-card" data-category="aws">
+        <article class="card blog-card" id="aws-migration" data-category="aws">
           <img class="blog-cover" src="images/aws-migration.webp" width="720" height="405" alt="" loading="lazy" decoding="async">
           <p class="eyebrow">AWS</p>
           <h3>Cần chuẩn bị gì trước khi di chuyển hệ thống lên AWS?</h3>
           <p>Những câu hỏi về ứng dụng, dữ liệu, chi phí và thời gian gián đoạn cần làm rõ trước khi lập kế hoạch.</p>
         </article>
-        <article class="card blog-card" data-category="bi">
+        <article class="card blog-card" id="thong-nhat-kpi" data-category="bi">
           <img class="blog-cover" src="images/kpi-dashboard.webp" width="720" height="405" alt="" loading="lazy" decoding="async">
           <p class="eyebrow">BI &amp; Báo cáo</p>
           <h3>Cách thống nhất KPI giữa các phòng ban</h3>
           <p>Bắt đầu từ định nghĩa chỉ số, nguồn dữ liệu và cách đối chiếu số liệu trước khi xây dashboard.</p>
         </article>
-        <article class="card blog-card" data-category="data">
+        <article class="card blog-card" id="warehouse-va-lakehouse" data-category="data">
           <img class="blog-cover" src="images/data-lakehouse.webp" width="720" height="405" alt="" loading="lazy" decoding="async">
           <p class="eyebrow">Data Platform</p>
           <h3>Data Warehouse và Lakehouse khác nhau ở đâu?</h3>
           <p>So sánh cách lưu trữ, truy vấn và phục vụ các nhu cầu phân tích trong doanh nghiệp.</p>
         </article>
-        <article class="card blog-card" data-category="ai">
+        <article class="card blog-card" id="chuan-bi-du-lieu-ai-agent" data-category="ai">
           <img class="blog-cover" src="images/ai-agent.webp" width="720" height="405" alt="" loading="lazy" decoding="async">
           <p class="eyebrow">AI Agent</p>
           <h3>Chuẩn bị dữ liệu cho AI Agent nội bộ</h3>
           <p>Những việc cần làm để xác định nguồn thông tin, phân quyền truy cập và kiểm tra câu trả lời của trợ lý AI.</p>
         </article>
-        <article class="card blog-card" data-category="aws">
+        <article class="card blog-card" id="ra-soat-chi-phi-aws" data-category="aws">
           <img class="blog-cover" src="images/aws-cost.webp" width="720" height="405" alt="" loading="lazy" decoding="async">
           <p class="eyebrow">AWS</p>
           <h3>Rà soát chi phí AWS nên bắt đầu từ đâu?</h3>
           <p>Cách rà soát mức sử dụng tài nguyên và chọn các hạng mục cần ưu tiên xem xét.</p>
+        </article>
+        <article class="card blog-card" id="kiem-tra-chat-luong-du-lieu" data-category="data">
+          <img class="blog-cover" src="images/data-platform.webp" width="720" height="405" alt="" loading="lazy" decoding="async">
+          <p class="eyebrow">Data Platform</p>
+          <h3>Kiểm tra chất lượng dữ liệu trước khi lên báo cáo</h3>
+          <p>Cách phát hiện dữ liệu thiếu, trùng và sai định dạng trước khi tính KPI.</p>
+        </article>
+        <article class="card blog-card" id="ket-noi-du-lieu-erp-crm" data-category="data">
+          <img class="blog-cover" src="images/data-lakehouse.webp" width="720" height="405" alt="" loading="lazy" decoding="async">
+          <p class="eyebrow">Data Platform</p>
+          <h3>Kết nối dữ liệu ERP và CRM nên bắt đầu từ đâu?</h3>
+          <p>Chọn khóa đối chiếu và xác định nguồn chịu trách nhiệm cho từng trường dữ liệu.</p>
+        </article>
+        <article class="card blog-card" id="dashboard-doanh-thu-da-kenh" data-category="bi">
+          <img class="blog-cover" src="images/kpi-dashboard.webp" width="720" height="405" alt="" loading="lazy" decoding="async">
+          <p class="eyebrow">BI &amp; Báo cáo</p>
+          <h3>Thiết kế dashboard doanh thu đa kênh</h3>
+          <p>Chọn cách tính doanh thu, xử lý hàng hoàn và tổ chức góc nhìn theo kênh bán.</p>
+        </article>
+        <article class="card blog-card" id="phan-quyen-bao-cao-bi" data-category="bi">
+          <img class="blog-cover" src="images/aws-cost.webp" width="720" height="405" alt="" loading="lazy" decoding="async">
+          <p class="eyebrow">BI &amp; Báo cáo</p>
+          <h3>Phân quyền báo cáo BI theo phòng ban</h3>
+          <p>Xác định ai cần xem báo cáo nào và kiểm tra quyền trước khi chia sẻ.</p>
+        </article>
+        <article class="card blog-card" id="kiem-chung-ai-agent" data-category="ai">
+          <img class="blog-cover" src="images/ai-agent.webp" width="720" height="405" alt="" loading="lazy" decoding="async">
+          <p class="eyebrow">AI Agent</p>
+          <h3>Kiểm chứng câu trả lời của AI Agent trên dữ liệu nội bộ</h3>
+          <p>Xây bộ câu hỏi mẫu và đối chiếu kết quả với nguồn dữ liệu được cấp quyền.</p>
         </article>
       </div>
       <nav class="blog-pagination" aria-label="Phân trang Blog" hidden></nav>
