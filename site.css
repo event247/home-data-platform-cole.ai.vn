@@ -67,3 +67,9 @@
 
 .blog-list .blog-card[id]{scroll-margin-top:100px}
 .blog-list .blog-card:target{outline:2px solid var(--blue);outline-offset:3px}
+
+.blog-card-linked{position:relative}
+.blog-card-linked h3 a::after{content:"";position:absolute;inset:0;border-radius:var(--radius)}
+.blog-card-linked:focus-within{outline:2px solid var(--blue);outline-offset:2px}
+.blog-card-linked:hover h3 a{color:var(--blue);text-decoration:underline}
+.blog-card-linked > .textlink{align-self:flex-start;margin-top:12px}

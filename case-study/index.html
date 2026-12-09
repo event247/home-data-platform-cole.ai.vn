@@ -13,6 +13,7 @@
   <script src="../footer.js" defer></script>
   <script src="../contact.js" defer></script>
   <script src="../blog/blog.js" defer></script>
+  <script src="metrics.js" defer></script>
 </head>
 <body id="top">
 <svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true"><defs>
@@ -38,8 +39,8 @@
       <div class="case-customers-intro">
       <h1 id="case-customers-title">Doanh nghiệp đồng hành cùng Cole</h1>
       <dl class="case-metrics">
-        <div><dt>Khách hàng</dt><dd>500+</dd></div>
-        <div><dt>Người dùng</dt><dd>200K</dd></div>
+        <div><dt>Khách hàng</dt><dd><span class="case-metric-readable">500+</span><span aria-hidden="true" data-count="500" data-suffix="+">500+</span></dd></div>
+        <div><dt>Người dùng</dt><dd><span class="case-metric-readable">200K</span><span aria-hidden="true" data-count="200" data-suffix="K">200K</span></dd></div>
       </dl>
       </div>
     </div>
@@ -119,12 +120,12 @@
       </div>
       <p id="blog-results" class="blog-results" role="status" hidden></p>
       <div class="grid g3 blog-list">
-        <article class="card blog-card" id="vsico" data-category="bi">
+        <article class="card blog-card blog-card-linked" id="vsico" data-category="bi">
           <img class="blog-cover" src="https://cole.vn/storage/post/198/thumbnail/VSICO%20-%20COLE.png" width="720" height="405" alt="" loading="lazy" decoding="async">
           <p class="eyebrow">VSICO</p>
           <h3><a href="vsico-power-bi.html">Phân tích dữ liệu và xây dựng dashboard Power BI</a></h3>
           <p>Cole và VSICO hợp tác phát triển kỹ năng phân tích dữ liệu và thực hành xây dựng dashboard.</p>
-          <a class="textlink" href="vsico-power-bi.html">Đọc Case Study</a>
+          <span class="textlink" aria-hidden="true">Đọc Case Study</span>
         </article>
         <article class="card blog-card" id="taekwondo-viet-nam" data-category="bi">
           <img class="blog-cover" src="../blog/images/kpi-dashboard.webp" width="720" height="405" alt="" loading="lazy" decoding="async">

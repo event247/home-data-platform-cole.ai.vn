@@ -2,7 +2,7 @@
 .article-heading{max-width:850px}
 .article-breadcrumb{display:flex;flex-wrap:wrap;gap:8px;color:var(--muted);font-size:14px;margin:0 0 20px}
 .article-breadcrumb a,.article-byline a{color:var(--blue);text-decoration:underline;text-underline-offset:3px}
-.article-heading h1{font-size:clamp(32px,5vw,55px);line-height:1.12;max-width:24ch}
+main:has(.article-heading){--article-heading-size:clamp(25px,4.5vw,30px);--article-heading-ratio:.84} .article-heading h1{font-size:var(--article-heading-size);line-height:1.25;max-width:36ch}
 .article-heading .sub{max-width:68ch}
 .article-byline{color:var(--muted);margin:16px 0}
 .article-cover{display:block;width:100%;height:auto;max-width:720px;border-radius:var(--radius)}
@@ -13,8 +13,8 @@
 .article-toc li+li{margin-top:7px}
 .article-toc a{color:var(--blue);text-decoration:underline;text-underline-offset:3px;font-size:15px}
 .article-prose{font-size:clamp(16px,1.8vw,18px);line-height:1.75}
-.article-prose h2{font-size:clamp(24px,3vw,32px);line-height:1.25;scroll-margin-top:105px;margin:0 0 12px}
-.article-prose h3{font-size:20px;line-height:1.35;margin:20px 0 8px}
+.article-prose h2,.related-heading h2{font-size:calc(var(--article-heading-size) * var(--article-heading-ratio));line-height:1.25}.article-prose h2{scroll-margin-top:105px;margin:0 0 12px}
+.article-prose h3,.related-card h3{font-size:calc(var(--article-heading-size) * var(--article-heading-ratio) * var(--article-heading-ratio));line-height:1.35}.article-prose h3{margin:20px 0 8px}.article-prose h4{font-size:calc(var(--article-heading-size) * var(--article-heading-ratio) * var(--article-heading-ratio) * var(--article-heading-ratio));line-height:1.4;margin:16px 0 6px}
 .article-prose section+section,.article-cta{margin-top:32px}
 .article-prose p{margin:0 0 14px}
 .article-prose ul,.article-prose ol{padding-left:24px}
