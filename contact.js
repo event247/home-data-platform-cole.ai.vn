@@ -1,0 +1,13 @@
+(() => {
+const $ = selector => document.querySelector(selector);
+const interestFromLink = new URLSearchParams(window.location.search).get('interest');
+const interestSelect = document.getElementById('interest');
+if (interestFromLink && Array.from(interestSelect.options).some(option => option.value === interestFromLink)) {
+  interestSelect.value = interestFromLink;
+}
+document.addEventListener('click',e=>{const a=e.target.closest('a');if(a?.dataset.interest){$('#interest').value=a.dataset.interest}if(a?.hasAttribute('data-privacy')){e.preventDefault();$('#privacy').showModal()}});$('#close-privacy').addEventListener('click',()=>$('#privacy').close());
+// CONFIG: set endpoint to a verified HTTPS CRM/API endpoint. It must accept JSON POST and return 2xx on successful lead creation. Leave empty for the explicit mailto fallback. Never embed private API keys in this HTML.
+const CONFIG={endpoint:'',email:'contact@cole.vn'};
+const form=$('#lead-form'),status=$('#form-status'), source=form.dataset.source || 'cole_aws_homepage';if(CONFIG.endpoint)status.textContent='Thông tin được sử dụng để COLE liên hệ tư vấn.';
+form.addEventListener('submit',async e=>{e.preventDefault();if(!form.reportValidity())return;const data=Object.fromEntries(new FormData(form));const digits=data.phone.replace(/\D/g,'');if(digits.length<8||digits.length>15){$('#phone').setCustomValidity('Vui lòng nhập số điện thoại hợp lệ.');$('#phone').reportValidity();return}const submit=form.querySelector('button[type=submit]');if(CONFIG.endpoint){submit.disabled=true;status.textContent='Đang gửi yêu cầu…';try{const res=await fetch(CONFIG.endpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...data,source})});if(!res.ok)throw Error('request');status.textContent='Yêu cầu đã được tiếp nhận.';form.reset();if(Array.isArray(window.dataLayer))window.dataLayer.push({event:'generate_lead',source});}catch{status.textContent='Chưa gửi được yêu cầu. Vui lòng thử lại hoặc liên hệ qua email/điện thoại.'}finally{submit.disabled=false}}else{const body=`Họ tên: ${data.name}\nSố điện thoại: ${data.phone}\nEmail: ${data.email}\nDoanh nghiệp: ${data.company}\nGiải pháp: ${data.interest}\nNhu cầu: ${data.need||'Chưa cung cấp'}\nĐồng ý liên hệ tư vấn: Có`;const url=`mailto:${CONFIG.email}?subject=${encodeURIComponent('Yêu cầu tư vấn COLE AWS / Data Platform')}&body=${encodeURIComponent(body)}`;status.textContent='Nội dung đã được chuẩn bị. Hãy gửi thư trong ứng dụng email để hoàn tất; website chưa gửi tự động.';const a=document.createElement('a');a.href=url;a.textContent=' Mở lại email';status.append(a);window.location.href=url;}});$('#phone').addEventListener('input',()=>$('#phone').setCustomValidity(''));
+})();
